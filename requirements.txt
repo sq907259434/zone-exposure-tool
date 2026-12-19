@@ -1,0 +1,11 @@
+# 运行界面所需的基础依赖
+pillow
+numpy
+
+# AI 识别（区域分割 / 人像抠图 / 材质解析）所需
+torch
+transformers
+huggingface_hub
+
+# 可选：装了之后引导滤波 / 高斯模糊走 scipy 加速（不装也能跑）
+scipy

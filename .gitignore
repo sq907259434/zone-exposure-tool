@@ -1,0 +1,22 @@
+# 模型权重（约 2GB，首次识别时自动下载到 模型/，不随仓库分发）
+模型/
+
+# 运行产物
+输出/
+*.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 本地调试 / 诊断目录
+_诊断_山体/
+.preview/
+.inbox/
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/

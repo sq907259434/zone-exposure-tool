@@ -1,0 +1,7 @@
+# Windows 批处理为 GBK 编码，禁止换行转换，避免双击失效
+*.bat -text
+*.cmd -text
+
+# 二进制资源
+*.jpg binary
+*.png binary
